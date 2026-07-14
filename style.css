@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+}
+
+.container, 
+.container1, 
+.container2, 
+.container3 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.3em;
+    background: white;
+    overflow: hidden;
+}
+
+.container {
+    background: linear-gradient(120deg, #e0f7fa, #e8fdf5);
+}
+
+.container1 {
+    background: linear-gradient(120deg, #fff9c4, #fffde7); 
+}
+
+.container2 {
+    background: linear-gradient(120deg, #e1f5fe, #f0faff); 
+}
+
+.container3 {
+    background: linear-gradient(120deg, #ffe0b2, #fff3e0); 
+}
+
+.container .box, 
+.container2 .box {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    background: #fff;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.container .box:hover, 
+.container2 .box:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.container .box img, 
+.container2 .box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 20px;
+    transition: transform 0.5s ease;
+}
+
+.container .box:hover img, 
+.container2 .box:hover img {
+    transform: scale(1.1);
+}
+@media (max-width: 700px) {
+  .container, .container1, .container2, .container3 { flex-direction: column; gap: 1em; height: auto; padding: 30px 0; }
+  .container .box, .container2 .box { width: 140px; height: 140px; }
+}
